@@ -132,6 +132,7 @@ Software for working with formal math data.
 - **[ntp-toolkit](https://github.com/wellecks/ntp-toolkit)** — A toolkit for constructing neural theorem proving datasets from Lean repositories. Used to build several training corpora (including precursors to lean-mathlib-rag), with support for tactic-state extraction, declaration tracing, and premise retrieval.
 - **[mathlib4-data-extraction](https://github.com/leanprover-community/mathlib4)** — Scripts and utilities for extracting structured data from Mathlib4.
 - **[REPL (Lean 4)](https://github.com/leanprover-community/repl)** — An official Lean 4 REPL for programmatic proof interaction.
+- **[TheoremOS](https://github.com/HuggingMath/theorem-os)** — Open-source Lean 4 runtime that preserves proof candidates, diagnostics and final verification records. A Linux replay with scripted candidates exercises the complete check without a model key.
 
 ---
 
